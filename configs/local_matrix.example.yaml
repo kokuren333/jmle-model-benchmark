@@ -1,0 +1,53 @@
+# Example matrix for scripts/run_local_benchmark.py.
+# Copy and edit; every matrix entry produces one run directory.
+#
+# Validate any config end-to-end on CPU first:
+#   .venv/bin/python scripts/run_local_benchmark.py \
+#       --config configs/local_matrix.example.yaml --dry-run --limit 3
+
+prefixes:
+  P00: "回答："
+  P01: "回答：**"
+  P02: "正解は **"
+  P03: "正解は"
+  P04: "Answer: "
+
+dataset:
+  mode: multi-year          # multi-year | official120
+  years: "2018-2026"
+  image_mode: no-image      # no-image | image-only | both
+
+matrix:
+  - run_id: example-e4b-bf16-direct-p01
+    condition_id: medgemma2-e4b-bf16-direct
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /path/to/medgemma-2-E4B-it
+      backend: transformers        # transformers | llama_cpp | mock
+      dtype: bfloat16
+      device: cuda
+      quantization: BF16
+      revision: null               # HF revision / commit, when known
+    condition: direct              # direct | reasoned
+    answer_prefix_id: P01          # key into `prefixes` above
+    questions:
+      limit: 20
+      # ids: ["2018A001", "2018A002"]   # explicit subset instead of limit
+      # ids_file: path/to/ids.txt
+
+  - run_id: example-e4b-bf16-reasoned-p01
+    condition_id: medgemma2-e4b-bf16-reasoned
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /path/to/medgemma-2-E4B-it
+      backend: transformers
+      dtype: bfloat16
+      device: cuda
+      quantization: BF16
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01          # D/R share the same final answer prefix
+    reasoning:
+      budget_tokens: 1024          # provisional; freeze after dev-set study
+    questions:
+      limit: 20

@@ -1,0 +1,52 @@
+# MedGemma 2 E4B (BF16) on the ai-server — first local-model matrix.
+#
+# Status: answer prefix P01 is the leading candidate from Phase 0.1
+# (E4B, 20 questions: option_probability_mass median 99.94%). The prefix is
+# NOT frozen yet — cross-model validation and the dev-100 comparison are
+# still open, which is why the prefix lives in this YAML, not in code.
+# Reasoning budget is provisional pending the natural-thinking-length study.
+
+prefixes:
+  P00: "回答："
+  P01: "回答：**"
+  P02: "正解は **"
+  P03: "正解は"
+  P04: "Answer: "
+
+dataset:
+  mode: multi-year
+  years: "2018-2026"
+  image_mode: no-image
+
+matrix:
+  - run_id: medgemma2-e4b-bf16-direct-p01
+    condition_id: medgemma2-e4b-bf16-direct
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/medgemma-2-E4B-it
+      backend: transformers
+      dtype: bfloat16
+      device: cuda
+      quantization: BF16
+      revision: null
+    condition: direct
+    answer_prefix_id: P01
+    questions:
+      limit: null
+
+  - run_id: medgemma2-e4b-bf16-reasoned-p01
+    condition_id: medgemma2-e4b-bf16-reasoned
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/medgemma-2-E4B-it
+      backend: transformers
+      dtype: bfloat16
+      device: cuda
+      quantization: BF16
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 1024
+    questions:
+      limit: null
