@@ -1,0 +1,1452 @@
+{
+  "n_excluded_total": 124,
+  "exclusions": [
+    {
+      "question_id": "2018A001",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A002",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A003",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A004",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A005",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A006",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A007",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A008",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A009",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A010",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A011",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A012",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A013",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A015",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A017",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A018",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A020",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018A021",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018B002",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2018B013",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2018B017",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018B023",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2018B027",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2018C004",
+      "reasons": [
+        "phase0_format_validation"
+      ],
+      "sources": [
+        "runs/phase0_1/phase0_1_stagetwenty.jsonl"
+      ]
+    },
+    {
+      "question_id": "2018C055",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2018D054",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2018E031",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2018F013",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2018F016",
+      "reasons": [
+        "phase0_2_thinking_length_measurement"
+      ],
+      "sources": [
+        "runs/phase0_2/thinking_length_e4b_partial.json"
+      ]
+    },
+    {
+      "question_id": "2018F019",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2018F028",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019A057",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019B020",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019B021",
+      "reasons": [
+        "phase0_2_thinking_length_measurement"
+      ],
+      "sources": [
+        "runs/phase0_2/thinking_length_e4b_partial.json"
+      ]
+    },
+    {
+      "question_id": "2019B038",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019C052",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019D021",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019D047",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019D062",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019E029",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019E049",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019F024",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2019F071",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020A006",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020A011",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020B001",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020B011",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020B025",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020C003",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020C039",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020E022",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020E027",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2020E042",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021A035",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021A047",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021A057",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021B016",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021B017",
+      "reasons": [
+        "phase0_2_thinking_length_measurement"
+      ],
+      "sources": [
+        "runs/phase0_2/thinking_length_e4b_partial.json"
+      ]
+    },
+    {
+      "question_id": "2021B020",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021B035",
+      "reasons": [
+        "phase0_2_thinking_length_measurement"
+      ],
+      "sources": [
+        "runs/phase0_2/thinking_length_e4b_partial.json"
+      ]
+    },
+    {
+      "question_id": "2021C008",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021D021",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021D040",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021D048",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021E031",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2021F022",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022A005",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022A057",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022B021",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022B027",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022B032",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022B040",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022C038",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022D009",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022D039",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022E042",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2022F024",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023B011",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023C003",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023C018",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023C035",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023C044",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023D019",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023D028",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023E011",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023E027",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023E036",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2023E041",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024A016",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024A019",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024A030",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024C001",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024C022",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024C038",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024C052",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024D042",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024E032",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024E039",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024E050",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2024F011",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025A006",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025B035",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025B036",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025C019",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025C020",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025D048",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025D065",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025E018",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025E040",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025F003",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025F012",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2025F047",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026A005",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026A006",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026A037",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026B034",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026C027",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026C056",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026D006",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026D042",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026E040",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026F018",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026F040",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    },
+    {
+      "question_id": "2026F045",
+      "reasons": [
+        "format_dev_prefix_selection"
+      ],
+      "sources": [
+        "runs/phase0_2/dev100_selection.json"
+      ]
+    }
+  ],
+  "jev_primary_vs_dataset_diff": {
+    "n": 25,
+    "note": "IDs in data/jmedqa_all.json (3,581) but not in jev primary (3,556). All 25 have answer_mode='numeric' in the dataset, while every is_calc item inside primary has answer_mode='option'. This is the observed data pattern; no exclusion rationale beyond the recorded metadata is asserted.",
+    "items": [
+      {
+        "question_id": "2018C066",
+        "year": 2018,
+        "section": "C",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "respiratory_disorders"
+      },
+      {
+        "question_id": "2018F084",
+        "year": 2018,
+        "section": "F",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "health_care_systems"
+      },
+      {
+        "question_id": "2019A075",
+        "year": 2019,
+        "section": "A",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "diagnostics_and_testing"
+      },
+      {
+        "question_id": "2019F084",
+        "year": 2019,
+        "section": "F",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "prevention_and_health_promotion"
+      },
+      {
+        "question_id": "2020C075",
+        "year": 2020,
+        "section": "C",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "health_care_systems"
+      },
+      {
+        "question_id": "2020D075",
+        "year": 2020,
+        "section": "D",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "respiratory_disorders"
+      },
+      {
+        "question_id": "2020F075",
+        "year": 2020,
+        "section": "F",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "pediatrics"
+      },
+      {
+        "question_id": "2021C075",
+        "year": 2021,
+        "section": "C",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "pediatrics"
+      },
+      {
+        "question_id": "2021F075",
+        "year": 2021,
+        "section": "F",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "prevention_and_health_promotion"
+      },
+      {
+        "question_id": "2022B050",
+        "year": 2022,
+        "section": "B",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "nephrology"
+      },
+      {
+        "question_id": "2022C075",
+        "year": 2022,
+        "section": "C",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "neonatology_and_perinatology"
+      },
+      {
+        "question_id": "2022F074",
+        "year": 2022,
+        "section": "F",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "prevention_and_health_promotion"
+      },
+      {
+        "question_id": "2023C075",
+        "year": 2023,
+        "section": "C",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "pediatrics"
+      },
+      {
+        "question_id": "2023F071",
+        "year": 2023,
+        "section": "F",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": true,
+        "is_case_based": true,
+        "clinical_area": "respiratory_disorders"
+      },
+      {
+        "question_id": "2023F075",
+        "year": 2023,
+        "section": "F",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "normal_structure_and_function"
+      },
+      {
+        "question_id": "2024A075",
+        "year": 2024,
+        "section": "A",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "prevention_and_health_promotion"
+      },
+      {
+        "question_id": "2024C073",
+        "year": 2024,
+        "section": "C",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": true,
+        "is_case_based": true,
+        "clinical_area": "endocrine_and_metabolic_disorders"
+      },
+      {
+        "question_id": "2024C075",
+        "year": 2024,
+        "section": "C",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "nephrology"
+      },
+      {
+        "question_id": "2025A075",
+        "year": 2025,
+        "section": "A",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "therapeutics_and_management"
+      },
+      {
+        "question_id": "2025C074",
+        "year": 2025,
+        "section": "C",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "respiratory_disorders"
+      },
+      {
+        "question_id": "2025C075",
+        "year": 2025,
+        "section": "C",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "pediatrics"
+      },
+      {
+        "question_id": "2025F075",
+        "year": 2025,
+        "section": "F",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "pediatrics"
+      },
+      {
+        "question_id": "2026A074",
+        "year": 2026,
+        "section": "A",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": false,
+        "clinical_area": "nephrology"
+      },
+      {
+        "question_id": "2026A075",
+        "year": 2026,
+        "section": "A",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "endocrine_and_metabolic_disorders"
+      },
+      {
+        "question_id": "2026D075",
+        "year": 2026,
+        "section": "D",
+        "answer_mode": "numeric",
+        "answer_count": 1,
+        "image_dependency": "none",
+        "has_unpublished_image": false,
+        "is_calc": true,
+        "is_linked": false,
+        "is_case_based": true,
+        "clinical_area": "endocrine_and_metabolic_disorders"
+      }
+    ]
+  }
+}

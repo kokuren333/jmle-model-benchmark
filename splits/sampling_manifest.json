@@ -1,0 +1,313 @@
+{
+  "spec": "CHATGPT_OPINION_BENCH_SAMPLING_2026-12-04.md sections 8 and 10",
+  "generated_at": "2026-12-04T23:36:04+09:00",
+  "generator_script": "scripts/generate_stratified_split.py",
+  "seed": 42,
+  "rng": {
+    "generator": "random.Random",
+    "algorithm": "Mersenne Twister",
+    "python_version": "3.12.16",
+    "id_order_before_shuffle": "ascending lexicographic within sampling group",
+    "draw_order": [
+      "reasoning_eval_300_v1",
+      "reasoning_budget_dev_100",
+      "initial_exploration_subset"
+    ]
+  },
+  "population": {
+    "source": "runs/regression-primary/items.jsonl",
+    "n_primary": 3556,
+    "n_excluded_tuning": 124,
+    "n_eligible": 3432,
+    "sha256_primary_ids": "126551c1e1af1734909d2e1648a3e78c39974254fdb777bdf6ceeb51a49aab4d",
+    "sha256_eligible_ids": "0dee73809284f56d0c526a96c37f89b911fce796c8c849281e8e27621323f502",
+    "sha256_excluded_ids": "376473b0b85a9a71002a59b7cd2d23ada2f6f1147541d850ca8978cc5ca9cf36"
+  },
+  "exclusion_sources": {
+    "format_dev_prefix_selection": 100,
+    "phase0_2_thinking_length_measurement": 4,
+    "phase0_format_validation": 20
+  },
+  "stratification": {
+    "variables": {
+      "period": [
+        "2018-2020",
+        "2021-2023",
+        "2024-2026"
+      ],
+      "select_group": {
+        "single": "select_k == 1",
+        "multiple": "select_k >= 2"
+      },
+      "image_group": {
+        "text_sufficient": [
+          "enough text",
+          "none"
+        ],
+        "text_insufficient": "all other image_dependency labels"
+      }
+    },
+    "allocation": "proportional, largest-remainder rounding",
+    "small_group_rule": "non-empty sampling group with allocation < 2 is merged into the adjacent-period group with the same select/image group (larger population wins; earlier period breaks ties); if the whole select/image column has been merged into one group and the allocation is still < 2, that allocation is accepted and recorded in merges"
+  },
+  "merges": {
+    "reasoning_eval_300_v1": [
+      {
+        "merged_strata": [
+          "2024-2026|multiple|text_insufficient"
+        ],
+        "into_group": "2021-2023|multiple|text_insufficient",
+        "reason": "allocation_below_2",
+        "target_allocation_before_merge": 0,
+        "target_population": 6
+      }
+    ],
+    "reasoning_budget_dev_100": [
+      {
+        "merged_strata": [
+          "2024-2026|multiple|text_insufficient"
+        ],
+        "into_group": "2021-2023|multiple|text_insufficient",
+        "reason": "allocation_below_2",
+        "target_allocation_before_merge": 0,
+        "target_population": 6
+      },
+      {
+        "merged_strata": [
+          "2018-2020|multiple|text_insufficient"
+        ],
+        "into_group": "2021-2023|multiple|text_insufficient",
+        "reason": "allocation_below_2",
+        "target_allocation_before_merge": 1,
+        "target_population": 18
+      },
+      {
+        "merged_strata": [],
+        "into_group": "2021-2023|multiple|text_insufficient",
+        "reason": "no_adjacent_group_remaining_allocation_accepted",
+        "target_allocation_before_merge": 1,
+        "target_population": 37
+      }
+    ]
+  },
+  "splits": {
+    "reasoning_eval_300_v1": {
+      "n": 300,
+      "sha256_ids": "3480c3df9adf4d4c112bfa38b6d49509bf9c03a8384fdadfdf27d752e0a8ccda"
+    },
+    "reasoning_budget_dev_100": {
+      "n": 100,
+      "sha256_ids": "2b732cd3379d1c0750d48596fefdc6d8d884877796bd452191340d8abda62d2d",
+      "initial_exploration_n": 20,
+      "initial_exploration_ids": [
+        "2018A067",
+        "2020A056",
+        "2019E013",
+        "2018A054",
+        "2019E012",
+        "2020D058",
+        "2018F005",
+        "2021F061",
+        "2023E007",
+        "2023B032",
+        "2022E016",
+        "2022C074",
+        "2022D017",
+        "2023A023",
+        "2025F029",
+        "2024B049",
+        "2026F057",
+        "2026B019",
+        "2025A001",
+        "2025F025"
+      ]
+    }
+  },
+  "linked_groups": {
+    "definition": "maximal runs of consecutive-numbered is_linked items within the same (year, block), computed on the eligible population; a singleton linked item is a group of one",
+    "n_groups": 47,
+    "n_linked_items_eligible": 435,
+    "n_groups_split_between_budget_dev_and_eval_300": 7,
+    "split_groups": [
+      {
+        "group": [
+          "2021F060",
+          "2021F061",
+          "2021F062",
+          "2021F063",
+          "2021F064",
+          "2021F065",
+          "2021F066",
+          "2021F067",
+          "2021F068",
+          "2021F069",
+          "2021F070",
+          "2021F071",
+          "2021F072",
+          "2021F073",
+          "2021F074"
+        ],
+        "in_eval_300": [
+          "2021F063",
+          "2021F065"
+        ],
+        "in_budget_dev": [
+          "2021F061"
+        ]
+      },
+      {
+        "group": [
+          "2022C060",
+          "2022C061",
+          "2022C062",
+          "2022C063",
+          "2022C064",
+          "2022C065",
+          "2022C066",
+          "2022C067",
+          "2022C068",
+          "2022C069",
+          "2022C070",
+          "2022C071",
+          "2022C072",
+          "2022C073",
+          "2022C074"
+        ],
+        "in_eval_300": [
+          "2022C069"
+        ],
+        "in_budget_dev": [
+          "2022C074"
+        ]
+      },
+      {
+        "group": [
+          "2022F059",
+          "2022F060",
+          "2022F061",
+          "2022F062",
+          "2022F063",
+          "2022F064",
+          "2022F065",
+          "2022F066",
+          "2022F067",
+          "2022F068",
+          "2022F069",
+          "2022F070",
+          "2022F071",
+          "2022F072",
+          "2022F073"
+        ],
+        "in_eval_300": [
+          "2022F068"
+        ],
+        "in_budget_dev": [
+          "2022F060"
+        ]
+      },
+      {
+        "group": [
+          "2024B041",
+          "2024B042",
+          "2024B043",
+          "2024B044",
+          "2024B045",
+          "2024B046",
+          "2024B047",
+          "2024B048",
+          "2024B049",
+          "2024B050"
+        ],
+        "in_eval_300": [
+          "2024B048"
+        ],
+        "in_budget_dev": [
+          "2024B049"
+        ]
+      },
+      {
+        "group": [
+          "2024F061",
+          "2024F062",
+          "2024F063",
+          "2024F064",
+          "2024F065",
+          "2024F066",
+          "2024F067",
+          "2024F068",
+          "2024F069",
+          "2024F070",
+          "2024F071",
+          "2024F072",
+          "2024F073",
+          "2024F074",
+          "2024F075"
+        ],
+        "in_eval_300": [
+          "2024F073"
+        ],
+        "in_budget_dev": [
+          "2024F069"
+        ]
+      },
+      {
+        "group": [
+          "2025C059",
+          "2025C060",
+          "2025C061",
+          "2025C062",
+          "2025C063",
+          "2025C064",
+          "2025C065",
+          "2025C066",
+          "2025C067",
+          "2025C068",
+          "2025C069",
+          "2025C070",
+          "2025C071",
+          "2025C072",
+          "2025C073"
+        ],
+        "in_eval_300": [
+          "2025C067"
+        ],
+        "in_budget_dev": [
+          "2025C060"
+        ]
+      },
+      {
+        "group": [
+          "2026C061",
+          "2026C062",
+          "2026C063",
+          "2026C064",
+          "2026C065",
+          "2026C066",
+          "2026C067",
+          "2026C068",
+          "2026C069",
+          "2026C070",
+          "2026C071",
+          "2026C072",
+          "2026C073",
+          "2026C074",
+          "2026C075"
+        ],
+        "in_eval_300": [
+          "2026C061",
+          "2026C073"
+        ],
+        "in_budget_dev": [
+          "2026C074"
+        ]
+      }
+    ]
+  },
+  "dataset_diff": {
+    "dataset": "data/jmedqa_all.json",
+    "n_dataset": 3581,
+    "n_not_in_primary": 25,
+    "observed_pattern": "all 25 have answer_mode='numeric'; all is_calc items inside primary have answer_mode='option'",
+    "detail_file": "excluded_ids.json:jev_primary_vs_dataset_diff"
+  }
+}

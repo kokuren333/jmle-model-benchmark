@@ -1,0 +1,1131 @@
+{
+  "name": "reasoning_budget_dev_100",
+  "n": 100,
+  "seed": 42,
+  "question_ids": [
+    "2018A067",
+    "2020A056",
+    "2019E013",
+    "2018A054",
+    "2019E012",
+    "2020D058",
+    "2018F005",
+    "2021F061",
+    "2023E007",
+    "2023B032",
+    "2022E016",
+    "2022C074",
+    "2022D017",
+    "2023A023",
+    "2025F029",
+    "2024B049",
+    "2026F057",
+    "2026B019",
+    "2025A001",
+    "2025F025",
+    "2019C051",
+    "2018D014",
+    "2018D011",
+    "2018D069",
+    "2019D004",
+    "2020C006",
+    "2020C015",
+    "2019D035",
+    "2020B017",
+    "2020B034",
+    "2018F051",
+    "2019B003",
+    "2020B009",
+    "2018F064",
+    "2020D063",
+    "2020E018",
+    "2020D033",
+    "2019A018",
+    "2020B005",
+    "2019B019",
+    "2019E034",
+    "2019E036",
+    "2019A009",
+    "2019E015",
+    "2019D016",
+    "2020D050",
+    "2019A069",
+    "2022C057",
+    "2022C059",
+    "2021C026",
+    "2021C044",
+    "2022C053",
+    "2022A040",
+    "2022D050",
+    "2021C001",
+    "2023C045",
+    "2023F040",
+    "2022E009",
+    "2023A018",
+    "2021A063",
+    "2022F038",
+    "2023D056",
+    "2021B026",
+    "2022E032",
+    "2021F026",
+    "2023B013",
+    "2022B003",
+    "2021F025",
+    "2023B014",
+    "2022F010",
+    "2021E048",
+    "2022F060",
+    "2023C048",
+    "2026A014",
+    "2024F069",
+    "2025E012",
+    "2026C074",
+    "2024F041",
+    "2024D046",
+    "2025C060",
+    "2026D011",
+    "2024E044",
+    "2024B028",
+    "2026A028",
+    "2026F022",
+    "2025E027",
+    "2025D027",
+    "2025C021",
+    "2026E022",
+    "2024E025",
+    "2026A035",
+    "2025C017",
+    "2026C023",
+    "2024C047",
+    "2024D018",
+    "2025D009",
+    "2026E014",
+    "2026C009",
+    "2025A055",
+    "2024C026"
+  ],
+  "items": [
+    {
+      "question_id": "2018A067",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|multiple|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2020A056",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_insufficient"
+      },
+      "sampling_group": "2018-2020|single|text_insufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2019E013",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2018A054",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2019E012",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2020D058",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2018F005",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2021F061",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|multiple|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2023E007",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_insufficient"
+      },
+      "sampling_group": "2021-2023|single|text_insufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2023B032",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2022E016",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2022C074",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2022D017",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2023A023",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2025F029",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|multiple|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2024B049",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2026F057",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2026B019",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2025A001",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2025F025",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": true
+    },
+    {
+      "question_id": "2019C051",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|multiple|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2018D014",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|multiple|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2018D011",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|multiple|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2018D069",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|multiple|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019D004",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_insufficient"
+      },
+      "sampling_group": "2018-2020|single|text_insufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020C006",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_insufficient"
+      },
+      "sampling_group": "2018-2020|single|text_insufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020C015",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019D035",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020B017",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020B034",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2018F051",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019B003",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020B009",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2018F064",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020D063",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020E018",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020D033",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019A018",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020B005",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019B019",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019E034",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019E036",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019A009",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019E015",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019D016",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2020D050",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2018-2020|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2019A069",
+      "stratum": {
+        "period": "2018-2020",
+        "select_group": "multiple",
+        "image_group": "text_insufficient"
+      },
+      "sampling_group": "2021-2023|multiple|text_insufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022C057",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|multiple|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022C059",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|multiple|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2021C026",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|multiple|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2021C044",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_insufficient"
+      },
+      "sampling_group": "2021-2023|single|text_insufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022C053",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_insufficient"
+      },
+      "sampling_group": "2021-2023|single|text_insufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022A040",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022D050",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2021C001",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2023C045",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2023F040",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022E009",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2023A018",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2021A063",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022F038",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2023D056",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2021B026",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022E032",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2021F026",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2023B013",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022B003",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2021F025",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2023B014",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022F010",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2021E048",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2022F060",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2023C048",
+      "stratum": {
+        "period": "2021-2023",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2021-2023|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026A014",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|multiple|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2024F069",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "multiple",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|multiple|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2025E012",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_insufficient"
+      },
+      "sampling_group": "2024-2026|single|text_insufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026C074",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_insufficient"
+      },
+      "sampling_group": "2024-2026|single|text_insufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2024F041",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2024D046",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2025C060",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026D011",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2024E044",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2024B028",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026A028",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026F022",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2025E027",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2025D027",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2025C021",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026E022",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2024E025",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026A035",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2025C017",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026C023",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2024C047",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2024D018",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2025D009",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026E014",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2026C009",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2025A055",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    },
+    {
+      "question_id": "2024C026",
+      "stratum": {
+        "period": "2024-2026",
+        "select_group": "single",
+        "image_group": "text_sufficient"
+      },
+      "sampling_group": "2024-2026|single|text_sufficient",
+      "initial_exploration": false
+    }
+  ],
+  "initial_exploration_ids": [
+    "2018A067",
+    "2020A056",
+    "2019E013",
+    "2018A054",
+    "2019E012",
+    "2020D058",
+    "2018F005",
+    "2021F061",
+    "2023E007",
+    "2023B032",
+    "2022E016",
+    "2022C074",
+    "2022D017",
+    "2023A023",
+    "2025F029",
+    "2024B049",
+    "2026F057",
+    "2026B019",
+    "2025A001",
+    "2025F025"
+  ]
+}
