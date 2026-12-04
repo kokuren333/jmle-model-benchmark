@@ -1,0 +1,233 @@
+# Budget dev stage 1 (technical elimination only): first-20 of
+# splits/reasoning_budget_dev_100, budgets 512/1024/2048, ctx 8192
+# (production-identical). Accuracy is recorded in items but must NOT
+# be used to select the budget; only closure/truncation behaviour.
+prefixes:
+  P00: "回答："
+  P01: "回答：**"
+  P02: "正解は **"
+  P03: "正解は"
+  P04: "Answer: "
+
+dataset:
+  mode: multi-year
+  years: "2018-2026"
+  image_mode: both
+
+matrix:
+
+  - run_id: budgetdev-medgemma2-e4b-bf16-r512
+    condition_id: budgetdev-medgemma2-e4b-bf16-r512
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 512
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-medgemma2-e4b-bf16-r1024
+    condition_id: budgetdev-medgemma2-e4b-bf16-r1024
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 1024
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-medgemma2-e4b-bf16-r2048
+    condition_id: budgetdev-medgemma2-e4b-bf16-r2048
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 2048
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-gemma4-e4b-bf16-r512
+    condition_id: budgetdev-gemma4-e4b-bf16-r512
+    model:
+      id: google/gemma-4-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 512
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-gemma4-e4b-bf16-r1024
+    condition_id: budgetdev-gemma4-e4b-bf16-r1024
+    model:
+      id: google/gemma-4-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 1024
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-gemma4-e4b-bf16-r2048
+    condition_id: budgetdev-gemma4-e4b-bf16-r2048
+    model:
+      id: google/gemma-4-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 2048
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-medgemma2-26b-q4km-r512
+    condition_id: budgetdev-medgemma2-26b-q4km-r512
+    model:
+      id: google/medgemma-2-26B-A4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-26B-A4B-it-Q4_K_M.gguf
+      backend: llama_cpp
+      quantization: Q4_K_M
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 512
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-medgemma2-26b-q4km-r1024
+    condition_id: budgetdev-medgemma2-26b-q4km-r1024
+    model:
+      id: google/medgemma-2-26B-A4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-26B-A4B-it-Q4_K_M.gguf
+      backend: llama_cpp
+      quantization: Q4_K_M
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 1024
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-medgemma2-26b-q4km-r2048
+    condition_id: budgetdev-medgemma2-26b-q4km-r2048
+    model:
+      id: google/medgemma-2-26B-A4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-26B-A4B-it-Q4_K_M.gguf
+      backend: llama_cpp
+      quantization: Q4_K_M
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 2048
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-gemma4-26b-q4km-r512
+    condition_id: budgetdev-gemma4-26b-q4km-r512
+    model:
+      id: google/gemma-4-26B-A4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-26B-A4B-it-Q4_K_M.gguf
+      backend: llama_cpp
+      quantization: Q4_K_M
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 512
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-gemma4-26b-q4km-r1024
+    condition_id: budgetdev-gemma4-26b-q4km-r1024
+    model:
+      id: google/gemma-4-26B-A4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-26B-A4B-it-Q4_K_M.gguf
+      backend: llama_cpp
+      quantization: Q4_K_M
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 1024
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
+
+  - run_id: budgetdev-gemma4-26b-q4km-r2048
+    condition_id: budgetdev-gemma4-26b-q4km-r2048
+    model:
+      id: google/gemma-4-26B-A4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-26B-A4B-it-Q4_K_M.gguf
+      backend: llama_cpp
+      quantization: Q4_K_M
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 2048
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_first20.ids.txt
