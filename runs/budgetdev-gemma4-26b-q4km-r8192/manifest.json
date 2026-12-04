@@ -1,0 +1,96 @@
+{
+  "run_id": "budgetdev-gemma4-26b-q4km-r8192",
+  "runner": "local",
+  "condition_id": "budgetdev-gemma4-26b-q4km-r8192",
+  "dataset_mode": "multi-year",
+  "image_mode": "both",
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "endpoint": null,
+  "requested_model": "google/gemma-4-26B-A4B-it",
+  "provider": "local-llama_cpp",
+  "backend": {
+    "backend": "llama_cpp",
+    "model_path": "/run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-26B-A4B-it-Q4_K_M.gguf",
+    "server_url": "http://127.0.0.1:50617",
+    "spawned_server": true,
+    "n_gpu_layers": 99,
+    "ctx_size": 16384,
+    "initial_n_probs": 200,
+    "backend_commit": "b1-017c3a7",
+    "load_ms": 5567.249566025566,
+    "llama_cpp_build": "b1-017c3a7",
+    "server_model": null,
+    "n_ctx": null,
+    "bos_token_id": 2,
+    "quantization": "Q4_K_M"
+  },
+  "model_load_ms": 5567.249566025566,
+  "weights": {
+    "path": "/run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-26B-A4B-it-Q4_K_M.gguf",
+    "total_bytes": 16796017760,
+    "files": [
+      {
+        "name": "gemma-4-26B-A4B-it-Q4_K_M.gguf",
+        "bytes": 16796017760,
+        "sha256": "2289deaba79c84dfa5727922ac0e7aee2a4807cc5b438faebdb75644e4856c7c"
+      }
+    ]
+  },
+  "dataset_sha256": "f46df87d7c7b10724e6faf652ac7a94344c6cd78afc6f0699d0f6124b54a2c81",
+  "protocol_sha256": "56c901cb9330d299c75a1efbc1c34cc9d56ba7b0b52b800013c0f2840b7c4877",
+  "extension_protocol_sha256": "0a18922e4e48a173302a5c150ed767f4f3c01ae8e141e48fb02b16d584bb6685",
+  "chat_template_sha256": "6a1015c47ccfcfa67c3b772385bccee357a4d37c3cda37bd202e9047f391ab82",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3080",
+    "memory_total": "20480 MiB",
+    "driver": "595.99.02"
+  },
+  "started_at_utc": "2026-12-04T17:47:41.785470+00:00",
+  "python": "3.12.16",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "concurrency": 1,
+  "probability_extraction": {
+    "method": "next_token_likelihood",
+    "scoring_position": "first_answer_label",
+    "normalization": "original_option_set",
+    "grammar": false,
+    "logit_bias": false
+  },
+  "answer_prefix": {
+    "id": "P01",
+    "text": "回答：**",
+    "token_ids": [
+      49695,
+      237184,
+      1018
+    ],
+    "shared_across_direct_reasoned": true
+  },
+  "condition": "reasoned",
+  "reasoning": {
+    "enabled": true,
+    "budget_tokens": 8192
+  },
+  "sampling": {
+    "temperature": null,
+    "seed": null,
+    "note": "greedy scoring; no sampling applied to scored distribution"
+  },
+  "multi_select_rule": "top-k over original-option probabilities; k=gold answer_count / exam metadata",
+  "resumed_from_existing": 0,
+  "finished_at_utc": "2026-12-04T17:53:19.183341+00:00",
+  "n_eligible": 20,
+  "n_excluded": 25,
+  "evaluated_question_ids_sha256": "efac84e68ba5bc665d200cb1eafb834b3ffeefc84f7a3ff9f5b9b21e5d08b941",
+  "peak_vram_mib": 17670.0
+}

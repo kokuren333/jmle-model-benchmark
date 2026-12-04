@@ -1,0 +1,83 @@
+=== stage2 driver start 2026-12-05T03:00:29+09:00 ===
+--- RUN budgetdev2-medgemma2-26b-q4km-r2048 (config budget_dev_stage2_medgemma2-26b-q4km_r2048.yaml) start 2026-12-05T03:00:29+09:00 ---
+dataset: 3556 eligible, 25 excluded
+[budgetdev2-medgemma2-26b-q4km-r2048] 80 to run (0 already recorded)
+[1/80] 2018D011 ok
+reasoning_text head: '<|channel>thought\n\n*   Topic: Occupational health (labor forms and associated health disorders).\n*  '
+PASS: budgetdev2-medgemma2-26b-q4km-r2048 first record 2018D011 provider=local-llama_cpp reasoning_tokens=1006 truncated=False
+RUN budgetdev2-medgemma2-26b-q4km-r2048: first-record verification PASS (attempt 1)
+[2/80] 2018D014 ok
+[3/80] 2018D069 ok
+[4/80] 2018F051 ok
+[5/80] 2018F064 ok
+[6/80] 2019A009 ok
+[7/80] 2019A018 ok
+[8/80] 2019A069 ok
+[9/80] 2019B003 ok
+[10/80] 2019B019 ok
+[11/80] 2019C051 ok
+[12/80] 2019D004 ok
+[13/80] 2019D016 ok
+[14/80] 2019D035 ok
+[15/80] 2019E015 ok
+[16/80] 2019E034 ok
+[17/80] 2019E036 ok
+[18/80] 2020B005 ok
+[19/80] 2020B009 ok
+[20/80] 2020B017 ok
+[21/80] 2020B034 ok
+[22/80] 2020C006 ok
+[23/80] 2020C015 ok
+[24/80] 2020D033 ok
+[25/80] 2020D050 ok
+[26/80] 2020D063 ok
+[27/80] 2020E018 ok
+[28/80] 2021A063 ok
+[29/80] 2021B026 ok
+[30/80] 2021C001 ok
+[31/80] 2021C026 ok
+[32/80] 2021C044 ok
+[33/80] 2021E048 ok
+[34/80] 2021F025 ok
+[35/80] 2021F026 ok
+[36/80] 2022A040 ok
+[37/80] 2022B003 ok
+[38/80] 2022C053 ok
+[39/80] 2022C057 ok
+[40/80] 2022C059 ok
+[41/80] 2022D050 ok
+[42/80] 2022E009 ok
+[43/80] 2022E032 ok
+[44/80] 2022F010 ok
+[45/80] 2022F038 ok
+[46/80] 2022F060 ok
+[47/80] 2023A018 ok
+[48/80] 2023B013 ok
+[49/80] 2023B014 ok
+[50/80] 2023C045 ok
+[51/80] 2023C048 ok
+[52/80] 2023D056 ok
+[53/80] 2023F040 ok
+[54/80] 2024B028 ok
+[55/80] 2024C026 ok
+[56/80] 2024C047 ok
+[57/80] 2024D018 ok
+[58/80] 2024D046 ok
+[59/80] 2024E025 ok
+[60/80] 2024E044 ok
+[61/80] 2024F041 ok
+[62/80] 2024F069 ok
+[63/80] 2025A055 ok
+[64/80] 2025C017 ok
+[65/80] 2025C021 ok
+[66/80] 2025C060 ok
+[67/80] 2025D009 ok
+[68/80] 2025D027 ok
+[69/80] 2025E012 ok
+[70/80] 2025E027 ok
+[71/80] 2026A014 ok
+[72/80] 2026A028 ok
+[73/80] 2026A035 ok
+[74/80] 2026C009 ok
+[75/80] 2026C023 ok
+[76/80] 2026C074 ok

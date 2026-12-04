@@ -1,0 +1,25 @@
+{
+  "dataset_mode": "multi-year",
+  "image_mode": "both",
+  "n_attempted": 3556,
+  "n_success": 3556,
+  "n_correct_exact_set": 2739,
+  "accuracy_exact_set": 0.7702474690663667,
+  "accuracy_wilson95": [
+    0.7561337199032099,
+    0.7837779649943306
+  ],
+  "single_select_n": 3097,
+  "multi_select_n": 459,
+  "latency_ms": {
+    "mean": 134.5031698190609,
+    "p50": 111.27244049566798,
+    "p90": 242.24351200973615,
+    "p95": 294.24045953783207,
+    "p99": 393.6268331861348
+  },
+  "single_select_nll": 0.8437609622822589,
+  "single_select_multiclass_brier": 0.2968638301514044,
+  "top1_confidence_ece_10bin_exploratory": 0.13077325392077846,
+  "official_style": null
+}

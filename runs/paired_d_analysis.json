@@ -1,0 +1,111 @@
+{
+ "condition": "direct (D), P01, full primary set (3,556)",
+ "runs": {
+  "medgemma2_e4b_bf16": {
+   "run_id": "medgemma2-e4b-bf16-llamacpp-direct-p01",
+   "n_ok": 3556,
+   "accuracy": 0.6099550056242969
+  },
+  "gemma4_e4b_bf16": {
+   "run_id": "gemma4-e4b-bf16-llamacpp-direct-p01",
+   "n_ok": 3556,
+   "accuracy": 0.6302024746906637
+  },
+  "medgemma2_26b_q4km": {
+   "run_id": "medgemma2-26b-q4km-llamacpp-direct-p01",
+   "n_ok": 3556,
+   "accuracy": 0.7702474690663667
+  },
+  "gemma4_26b_q4km": {
+   "run_id": "gemma4-26b-q4km-llamacpp-direct-p01",
+   "n_ok": 3556,
+   "accuracy": 0.8076490438695163
+  }
+ },
+ "pairs": [
+  {
+   "pair": [
+    "medgemma2_e4b_bf16",
+    "gemma4_e4b_bf16"
+   ],
+   "meaning": "specialization at E4B size",
+   "n_common": 3556,
+   "both_correct": 1981,
+   "both_wrong": 1127,
+   "a_only_correct": 188,
+   "b_only_correct": 260,
+   "discordant_total": 448,
+   "accuracy_a": 0.6099550056242969,
+   "accuracy_b": 0.6302024746906637,
+   "accuracy_diff_a_minus_b": -0.020247469066366763,
+   "accuracy_diff_95ci_paired": [
+    -0.03189477717941171,
+    -0.008600160953321823
+   ],
+   "mcnemar_exact_p_two_sided": 0.0007769175791893794
+  },
+  {
+   "pair": [
+    "medgemma2_26b_q4km",
+    "medgemma2_e4b_bf16"
+   ],
+   "meaning": "size effect within MedGemma 2",
+   "n_common": 3556,
+   "both_correct": 1994,
+   "both_wrong": 642,
+   "a_only_correct": 745,
+   "b_only_correct": 175,
+   "discordant_total": 920,
+   "accuracy_a": 0.7702474690663667,
+   "accuracy_b": 0.6099550056242969,
+   "accuracy_diff_a_minus_b": 0.1602924634420697,
+   "accuracy_diff_95ci_paired": [
+    0.1444261690179079,
+    0.17615875786623153
+   ],
+   "mcnemar_exact_p_two_sided": 2.4601491748932373e-84
+  },
+  {
+   "pair": [
+    "gemma4_26b_q4km",
+    "medgemma2_26b_q4km"
+   ],
+   "meaning": "specialization at 26B size",
+   "n_common": 3556,
+   "both_correct": 2583,
+   "both_wrong": 528,
+   "a_only_correct": 289,
+   "b_only_correct": 156,
+   "discordant_total": 445,
+   "accuracy_a": 0.8076490438695163,
+   "accuracy_b": 0.7702474690663667,
+   "accuracy_diff_a_minus_b": 0.03740157480314965,
+   "accuracy_diff_95ci_paired": [
+    0.025839566250586983,
+    0.04896358335571232
+   ],
+   "mcnemar_exact_p_two_sided": 2.908165248163974e-10
+  },
+  {
+   "pair": [
+    "gemma4_26b_q4km",
+    "gemma4_e4b_bf16"
+   ],
+   "meaning": "size effect within Gemma 4",
+   "n_common": 3556,
+   "both_correct": 2083,
+   "both_wrong": 526,
+   "a_only_correct": 789,
+   "b_only_correct": 158,
+   "discordant_total": 947,
+   "accuracy_a": 0.8076490438695163,
+   "accuracy_b": 0.6302024746906637,
+   "accuracy_diff_a_minus_b": 0.1774465691788526,
+   "accuracy_diff_95ci_paired": [
+    0.16151914030797557,
+    0.19337399804972963
+   ],
+   "mcnemar_exact_p_two_sided": 1.928259635553956e-101
+  }
+ ]
+}

@@ -10,6 +10,16 @@ Research code and reproducibility artifacts for the manuscript:
 
 The completed primary run evaluated 3,556 option-choice JMedQA items from 2018-2026. Exact-set accuracy was 88.58% (3,150/3,556). The main finding was that performance aligned more closely with JMedQA's text-information sufficiency annotations than with the mere presence of an image reference. Native per-option probabilities also supported retrospective selective prediction on single-select items.
 
+## Local-model extension — interim report (paused)
+
+An extension evaluating local open models (MedGemma 2 and Gemma 4) under the
+same protocol runs on the feat/local-runner branch and is currently **paused by
+the author partway through**. See
+[reports/INTERIM_REPORT.md](reports/INTERIM_REPORT.md) for the interim
+results (full-set Direct condition for four models, reasoning-budget dev
+results, generation throughput), the exact completion status, and
+reproduction / resume instructions.
+
 ## Reproducibility
 
 1. Create a Python environment.

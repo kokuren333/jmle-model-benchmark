@@ -1,0 +1,36 @@
+# Budget dev stage 2: remaining 80 of splits/reasoning_budget_dev_100
+# (first-20 excluded; stage 1 covered them), budgets 2048 vs 4096,
+# ctx 16384 (user directive: uniform wide context). Technical metrics
+# only (closure / token lengths / time); accuracy is recorded in items
+# but must NOT be used to select the budget.
+prefixes:
+  P00: "回答："
+  P01: "回答：**"
+  P02: "正解は **"
+  P03: "正解は"
+  P04: "Answer: "
+
+dataset:
+  mode: multi-year
+  years: "2018-2026"
+  image_mode: both
+
+matrix:
+
+  - run_id: budgetdev2-gemma4-e4b-bf16-r2048
+    condition_id: budgetdev2-gemma4-e4b-bf16-r2048
+    model:
+      id: google/gemma-4-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 16384
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 2048
+    questions:
+      ids_file: /home/kokuren/jmle-model-benchmark/splits/reasoning_budget_dev_rest80.ids.txt
