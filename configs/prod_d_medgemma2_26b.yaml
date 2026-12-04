@@ -1,0 +1,32 @@
+# Production run (single entry): MedGemma 2 26B Q4_K_M, Direct, P01, full set.
+# Split out of medgemma2_llama_cpp.yaml so the direct run can be launched
+# on its own (the runner executes every matrix entry in a config).
+
+prefixes:
+  P00: "回答："
+  P01: "回答：**"
+  P02: "正解は **"
+  P03: "正解は"
+  P04: "Answer: "
+
+dataset:
+  mode: multi-year
+  years: "2018-2026"
+  image_mode: both
+
+matrix:
+  - run_id: medgemma2-26b-q4km-llamacpp-direct-p01
+    condition_id: medgemma2-26b-q4km-direct
+    model:
+      id: google/medgemma-2-26B-A4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-26B-A4B-it-Q4_K_M.gguf
+      backend: llama_cpp
+      quantization: Q4_K_M
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: direct
+    answer_prefix_id: P01
+    questions:
+      limit: null

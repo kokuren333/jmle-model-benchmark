@@ -1,0 +1,48 @@
+# Production runs: E4B pair, Direct, P01, full set.
+# MedGemma 2 E4B (BF16) entry is copied from medgemma2_llama_cpp.yaml;
+# Gemma 4 E4B (BF16) entry added 2026-12-04 (GGUF verified in Phase 0.5).
+
+prefixes:
+  P00: "回答："
+  P01: "回答：**"
+  P02: "正解は **"
+  P03: "正解は"
+  P04: "Answer: "
+
+dataset:
+  mode: multi-year
+  years: "2018-2026"
+  image_mode: both
+
+matrix:
+  - run_id: medgemma2-e4b-bf16-llamacpp-direct-p01
+    condition_id: medgemma2-e4b-bf16-direct
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: direct
+    answer_prefix_id: P01
+    questions:
+      limit: null
+
+  - run_id: gemma4-e4b-bf16-llamacpp-direct-p01
+    condition_id: gemma4-e4b-bf16-direct
+    model:
+      id: google/gemma-4-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/gemma-4-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: direct
+    answer_prefix_id: P01
+    questions:
+      limit: null
