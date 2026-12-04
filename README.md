@@ -1,93 +1,92 @@
-# Jev x Japanese Medical Licensing Examination benchmark
+# MedGemma 2 / Gemma 4 ローカルベンチ（JMedQA・医師国家試験）
 
-Research code and reproducibility artifacts for the manuscript:
+Google の医療特化モデル **MedGemma 2** と、その素のベースモデル **Gemma 4** を、日本の医師国家試験問題 **JMedQA（2018–2026、3,556問）** で比較するローカル実行ベンチマークです。
 
-> **Ren Matsushita, MD.** *Information Sufficiency and Selective Prediction in a Structured Probabilistic Decision Model: Nine Years of the Japanese Medical Licensing Examination.*
+評価プロトコルは旧リポジトリ [jev-jmle-benchmark](https://github.com/kokuren333/jev-jmle-benchmark) で確立したものをそのまま引き継ぎ、データ読込・採点（`scripts/score.py`）・統計処理は無改変で使用しています。本リポジトリの対象は「ローカルモデルを同じ物差しで測る」拡張部分だけです。jev 本体の論文・結果は旧リポジトリを見てください。
 
-**Status:** Prepared for the GitHub whitepaper release `v1.0.0`. The work is a research benchmark and is not a clinical validation study.
+> **留保（著者指示による明記）**
+> 著者は途中で飽きて検証し切れていません。R 条件（推論あり）の本検証（層化抽出300問）は未実施であり、推論効果に関する記述はすべて dev 20問の速報に基づく仮説です。推論予算 dev の第2段は途中で中断しています。完了しているのは D 条件（推論なし）の全件評価と、推論予算 dev の第1段までです。
 
-## Main result
+## 旧リポジトリ（jev）との比較
 
-The completed primary run evaluated 3,556 option-choice JMedQA items from 2018-2026. Exact-set accuracy was 88.58% (3,150/3,556). The main finding was that performance aligned more closely with JMedQA's text-information sufficiency annotations than with the mere presence of an image reference. Native per-option probabilities also supported retrospective selective prediction on single-select items.
+| | jev（旧リポジトリ） | 本ベンチ |
+|---|---|---|
+| 対象モデル | Jev（`typesafe/jev-1.13`、クラウド API） | MedGemma 2 / Gemma 4（ローカル実行、llama.cpp） |
+| 問題集合 | JMedQA 3,556問（2018–2026） | **同一の 3,556問** |
+| 確率の取得 | API が返す選択肢ごとのネイティブ確率 | 回答位置の次トークン logprob から選択肢集合内で復元・正規化 |
+| 主結果（exact-set 正答率） | **88.58%**（3,150/3,556） | 61.00% – 80.76%（モデルによる。下表） |
+| 実行環境 | クラウド API | RTX 3080 20GB 1台 |
 
-## Local-model extension — interim report (paused)
+jev の 88.58% は別モデル・別条件（API ネイティブ確率）の参考値であり、同条件の直接比較ではありません。本ベンチの狙いは「同一データセット・同一採点で、ローカルモデル同士（とくに医療特化 vs 素のベース）を比べる」ことです。
 
-An extension evaluating local open models (MedGemma 2 and Gemma 4) under the
-same protocol runs on the feat/local-runner branch and is currently **paused by
-the author partway through**. See
-[reports/INTERIM_REPORT.md](reports/INTERIM_REPORT.md) for the interim
-results (full-set Direct condition for four models, reasoning-budget dev
-results, generation throughput), the exact completion status, and
-reproduction / resume instructions.
+## 主結果：D 条件（推論なし）全件 3,556問
 
-## Reproducibility
+D 条件ではモデルに生成させず、プロンプト＋回答接頭辞「回答：**」の直後にある選択肢ラベル（a–e）の確率を読み取って予測とします。1問あたり1回の forward で、較正指標（NLL / Brier / ECE）まで計算できます。
 
-1. Create a Python environment.
-2. Install the frozen dependencies in `environment/requirements-lock.txt` when available; otherwise use `environment/requirements.txt`.
-3. Set `OPENROUTER_API_KEY`.
-4. Run `scripts/download_data.py` to fetch the public benchmark sources.
-5. Run benchmark scripts following `protocol/PROTOCOL.md`.
+| モデル | 精度 | exact-set | Wilson 95% CI | NLL | Brier | ECE |
+|---|---|---|---|---|---|---|
+| Gemma 4 26B A4B | Q4_K_M | **80.76%** | [79.44, 82.03] | 1.0320 | 0.2557 | 0.1192 |
+| MedGemma 2 26B A4B | Q4_K_M | 77.02% | [75.61, 78.38] | 0.8438 | 0.2969 | 0.1308 |
+| Gemma 4 E4B | BF16 | 63.02% | [61.42, 64.59] | 1.2713 | 0.5116 | 0.1986 |
+| MedGemma 2 E4B | BF16 | 61.00% | [59.38, 62.59] | 1.2714 | 0.5201 | 0.1949 |
 
-The repository intentionally **does not redistribute JMedQA question text or examination images**. Those materials must be obtained from their upstream sources and used under the applicable terms. The included item-level derived outputs contain identifiers, predictions/probabilities, correctness, latency, and usage metadata, but no question text.
+同一問題での paired 解析でも、**素の Gemma 4 が医療特化の MedGemma 2 を両サイズで有意に上回りました**（E4B：−2.02pt [−3.19, −0.86]、p=0.00078／26B：Gemma が +3.74pt [+2.59, +4.90]、p=2.9e-10）。全モデルとも自信過剰です（ECE 0.119–0.199）。
 
-## Software, typesetting, and publication provenance
+## dev 速報：R 条件（推論あり）
 
-The benchmark and statistical workflow used Python 3.12.10 with the frozen
-environment recorded in `environment/requirements-lock.txt`, including
-NumPy 2.5.3, pandas 2.3.3, SciPy 1.18.1, Matplotlib 3.11.2, requests 2.34.2,
-and datasets 4.8.5. Source control and release preparation use Git and
-GitHub. The manuscript and Japanese companion were prepared with
-python-docx and converted to PDF with LibreOffice Writer 25.2.3.2 (x86_64).
+推論を生成させてから同じ確率抽出で採点する R 条件は、予算 dev の第1段（20問）までしか測っていません。この20問では MedGemma が両サイズで +15pt、Gemma が 0〜+5pt と、「特化の恩恵は思考させて初めて現れる」可能性が示唆されましたが、**n=20 の速報であり仮説です**。また MedGemma 2 E4B は 8,192 トークンの推論予算でも 6割の問題で思考が閉じませんでした（再考を繰り返すタイプ）。
 
-The English PDF uses embedded Liberation Serif and Liberation Sans fonts. The
-Japanese PDF uses embedded Noto Serif CJK JP and Noto Sans CJK JP fonts, with
-limited fallback glyph coverage from Carlito and Noto Sans CJK HK. The
-terminology guide uses Noto Serif CJK JP and Noto Sans CJK JP. The English and
-Japanese manuscripts are US Letter PDFs (9 pages each); the terminology
-guide is a three-page landscape A4 PDF. The PDFs are PDF 1.7, tagged, and
-contain embedded font subsets.
+本検証（全モデル共通の層化抽出300問、`splits/reasoning_eval_300_v1`）は未実施です。再開手順は中間報告に記載しています。
 
-Figures were produced or revised with Matplotlib-based tooling. The
-repository visualization script uses 180 dpi PNG output, but the final four
-redesigned manuscript figures are not asserted to be byte-identical to a
-single run of that script, and no explicit Matplotlib font family is claimed
-for those final figures.
+## 生成速度（実務値）
 
-Generative AI tools were used as disclosed in the manuscript for code
-development, statistical workflow design, literature discovery, language
-editing, figure redesign, and manuscript drafting. The author reviewed the
-analyses, numerical results, references, interpretations, and final manuscript
-and assumes responsibility for the work.
+llama.cpp / RTX 3080 20GB での推論生成速度の実測です。
 
-The public whitepaper is available as PDF in `paper/whitepaper/`. The
-English Markdown source is included for inspection; the Japanese PDF is the
-canonical Japanese publication artifact.
+| モデル | 生成速度（中央値） |
+|---|---|
+| MedGemma 2 E4B（BF16） | 61.3 tok/s |
+| Gemma 4 E4B（BF16） | 61.4 tok/s |
+| MedGemma 2 26B A4B（Q4_K_M） | 125.3 tok/s |
+| Gemma 4 26B A4B（Q4_K_M） | 125.4 tok/s |
 
-- [English whitepaper PDF](paper/whitepaper/Jev_JMLE_Whitepaper_EN_v1.0.pdf)
-- [Japanese whitepaper PDF](paper/whitepaper/Jev_JMLE_Whitepaper_JA_v1.0.pdf)
-- [English Markdown source](paper/manuscript_en.md)
+D 条件は生成を伴わないため全件でも数分で終わります（1問あたり E4B 約80ms / 26B 約134ms）。
 
-## Repository layout
+## 詳細
 
-- `scripts/` - benchmark, scoring, visualization, statistical and reconstruction code
-- `protocol/` - evaluation protocol and limitations
-- `results/primary/` - item-level derived outputs and aggregate results (no question text)
-- `results/statistical_analysis/` - statistical summaries and sensitivity analyses
-- `results/official_reconstruction/` - conservative examination-by-examination score reconstruction
-- `paper/` - public whitepaper source, PDFs, final/legacy figures, tables, and terminology report
-- `docs/` - publication notes and release instructions
+- 中間報告（数値の出典・条件定義・完了状態・再開手順）：[reports/INTERIM_REPORT.md](reports/INTERIM_REPORT.md)
+- ローカルランナーの設計メモ：[docs/LOCAL_RUNNER_NOTES.md](docs/LOCAL_RUNNER_NOTES.md)、[protocol/MEDGEMMA2_EXTENSION.md](protocol/MEDGEMMA2_EXTENSION.md)
+- 実行結果の生データ：`runs/`（各ランの items.jsonl / summary.json / manifest.json、paired 解析 `runs/paired_d_analysis.json`）
 
-## Important limitations
+## 再現手順
 
-This is a benchmark of constrained medical option selection, not a demonstration of autonomous clinical competence. No images were supplied. JMedQA's dataset-provided `image_dependency` annotations were used for stratification; detailed annotator/adjudication procedures and inter-rater reliability are not reported in the public dataset card. Multi-answer Choice probabilities were ranked top-k and are not treated as calibrated multilabel probabilities. Training-data contamination cannot be excluded for a closed model evaluated on publicly released examination questions.
+前提：NVIDIA GPU（20GB 級を想定）、Python 3.12、ビルド済み llama.cpp。
 
-## Licensing
+1. **環境構築**
+```bash
+python3.12 -m venv.venv &&.venv/bin/pip install -r environment/requirements-lock.txt
+```
+2. **データ取得**（JMedQA は上流から取得します。本リポジトリは問題文・画像を再配布しません）
+```bash
+.venv/bin/python scripts/download_data.py
+```
+3. **llama.cpp**：commit `017c3a785bf2118947b3593f5f7696d4225f0306` を CUDA 有効でビルドしてください。
+4. **モデルの取得と GGUF 変換**：Hugging Face から元ウェイト（BF16 safetensors）を取得します。MedGemma 2 は HAI-DEF の利用条件への同意が必要です（モデル重み自体は本リポジトリに含みません）。
+```bash
+# 例：E4B（BF16 のまま変換）
+python convert_hf_to_gguf.py <model_dir> --outfile <model>-BF16.gguf --outtype bf16
+# 例：26B（BF16 をマスターとして Q4_K_M に量子化）
+llama-quantize <model>-BF16.gguf <model>-Q4_K_M.gguf Q4_K_M
+```
+5. **実行**：`configs/` の本番用 config を使います。**`image_mode: both` が必須**です（これが jev primary の 3,556問を再現する設定です）。
+```bash
+.venv/bin/python scripts/run_local_benchmark.py --config configs/prod_d_e4b_pair.yaml
+.venv/bin/python scripts/score.py <run_dir> # 採点は旧リポジトリと同一の無改変スクリプト
+```
+ランナーには resume があり、中断したランは同じコマンドで続きから再開できます。各ランの manifest に重み・テンプレート・問題ID集合のハッシュが記録されます。
 
-Author-generated code is released under the MIT License (`LICENSE-CODE`). Author-generated manuscript text and figures are released under CC BY 4.0 (`LICENSE-DOCS`). Third-party datasets, examination content, model outputs, and provider materials are **not relicensed**; see `THIRD_PARTY_NOTICES.md`.
+## ライセンスと出典
 
-## Public whitepaper
-
-The intended canonical public version is the GitHub repository at
-https://github.com/kokuren333/jev-jmle-benchmark. The release tag `v1.0.0`
-identifies the whitepaper and its corresponding reproducibility artifacts.
-No Zenodo deposit or DOI is required for this publication route.
+- コードは MIT、ドキュメントは CC BY 4.0（旧リポジトリのライセンスを継承。`LICENSE-CODE` / `LICENSE-DOCS`）。
+- 本リポジトリは [jev-jmle-benchmark](https://github.com/kokuren333/jev-jmle-benchmark) のコードベースをフォークし、ローカルモデル用ランナーとその結果を追加したものです。
+- JMedQA の問題文・画像は再配布していません。収録しているのは識別子・予測確率・正誤・レイテンシ等の派生データのみです（推論テキストを含む `raw/` は問題文を含むため公開から除外しています）。
+- MedGemma 2 の重みは HAI-DEF の利用条件に従います。本リポジトリには重みを含みません。

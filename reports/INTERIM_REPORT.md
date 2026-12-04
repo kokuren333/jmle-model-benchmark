@@ -3,8 +3,8 @@
 > **留保（著者指示による明記）**
 > 著者は途中で飽きて検証し切れていません。R 条件の本検証（層化300問）は未実施であり、推論効果に関する記述はすべて dev 20問の速報に基づく仮説です。予算 dev 第2段は途中で中断しています。
 
-- 対象リポジトリ: kokuren333/jev-jmle-benchmark（jev の JMedQA ベンチをローカルモデルへ拡張）
-- ブランチ: `feat/local-runner`
+- 対象リポジトリ: kokuren333/jmle-model-benchmark（jev の JMedQA ベンチをローカルモデルへ拡張）
+- ブランチ: `main`
 - 実施期間: 2026-12-04 〜 2026-12-05（中断）
 - 実行環境: RTX 3080 20GB（driver 595.99.02）、Ubuntu、llama.cpp（commit `017c3a785bf2118947b3593f5f7696d4225f0306`、ビルド表記 `b1-017c3a7`）、Python 3.12.16
 - データセット: JMedQA 医師国家試験 2018–2026、primary 3,556問（jev 本家と同一集合。数値自由回答の25問は対象外）
@@ -108,11 +108,10 @@ items.jsonl の `reasoning_tokens ÷ generation_ms` を問題ごとに算出し�
 
 ## 再現手順
 
-1. リポジトリを取得し、本ブランチを使う。
+1. リポジトリを取得する。
    ```bash
-   git clone https://github.com/kokuren333/jev-jmle-benchmark
-   cd jev-jmle-benchmark
-   git checkout feat/local-runner
+   git clone https://github.com/kokuren333/jmle-model-benchmark
+   cd jmle-model-benchmark
    ```
 2. Python 環境（3.12系）。
    ```bash

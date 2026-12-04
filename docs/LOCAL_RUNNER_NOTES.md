@@ -1,6 +1,6 @@
 # Local Runner — Implementation Notes
 
-Branch: `feat/local-runner` (base: upstream HEAD `3037d1f`).
+Repository: kokuren333/jmle-model-benchmark `main` (forked from jev-jmle-benchmark HEAD `3037d1f`).
 Status as of 2026-12-04 (updated): both backends are implemented. The
 Transformers route is the raw-logit reference; the llama.cpp route
 (llama-server) is the production route and passed a GPU smoke test on
