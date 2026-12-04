@@ -15,7 +15,7 @@ Two implementations exist:
 
 - ``transformers_backend.TransformersBackend`` — reference route (raw logits).
 - ``mock_backend.MockBackend`` — deterministic CPU-only backend for dry runs.
-- ``llama_cpp_backend.LlamaCppBackend`` — planned production route (stub).
+- ``llama_cpp_backend.LlamaCppBackend`` — production route (llama-server).
 """
 from __future__ import annotations
 

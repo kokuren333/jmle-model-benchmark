@@ -70,7 +70,18 @@ def make_backend(model_cfg: dict, dry_run: bool):
     if kind in ("llama_cpp", "llama.cpp", "llamacpp"):
         from runners.llama_cpp_backend import LlamaCppBackend
 
-        return LlamaCppBackend(server_url=model_cfg.get("server_url", "http://127.0.0.1:8080"))
+        return LlamaCppBackend(
+            gguf_path=model_cfg.get("gguf_path") or model_cfg.get("path"),
+            server_url=model_cfg.get("server_url"),
+            server_binary=model_cfg.get("server_binary"),
+            host=model_cfg.get("host", "127.0.0.1"),
+            port=model_cfg.get("port"),
+            n_gpu_layers=model_cfg.get(
+                "n_gpu_layers", model_cfg.get("ngl", 99)
+            ),
+            ctx_size=model_cfg.get("ctx_size", 4096),
+            initial_n_probs=model_cfg.get("n_probs", 200),
+        )
     if kind == "mock":
         return MockBackend(model_path=model_cfg.get("path", "mock://local"))
     raise ValueError(f"unknown backend: {kind}")
@@ -87,6 +98,13 @@ def weights_manifest(model_path: str | None) -> dict:
     if not model_path:
         return {}
     p = Path(model_path)
+    if p.is_file():
+        size = p.stat().st_size
+        return {
+            "path": str(p),
+            "total_bytes": size,
+            "files": [{"name": p.name, "bytes": size, "sha256": sha256_file(p)}],
+        }
     if not p.is_dir():
         return {"path": model_path, "exists": False}
     files = []
@@ -155,10 +173,25 @@ def run_entry(entry: dict, cfg: dict, eligible: list[dict], src, excluded: list,
     budget = int(reasoning_cfg.get("budget_tokens", 1024))
 
     cache_key = json.dumps(
-        {k: model_cfg.get(k) for k in ("backend", "path", "dtype", "device")},
+        {
+            k: model_cfg.get(k)
+            for k in (
+                "backend", "path", "dtype", "device",
+                "gguf_path", "server_url", "port", "ctx_size",
+            )
+        },
         sort_keys=True,
     )
     if cache_key not in backend_cache:
+        # A spawned backend (llama.cpp) holds the whole GPU, so only one
+        # can be live at a time: retire cached backends that expose
+        # close() before creating the next one. Backends without close()
+        # (transformers, mock) keep the previous cache behaviour.
+        for key, (old_backend, _) in list(backend_cache.items()):
+            close = getattr(old_backend, "close", None)
+            if callable(close):
+                close()
+                del backend_cache[key]
         backend = make_backend(model_cfg, dry_run)
         load_info = backend.load()
         backend_cache[cache_key] = (backend, load_info)
@@ -182,7 +215,8 @@ def run_entry(entry: dict, cfg: dict, eligible: list[dict], src, excluded: list,
     backend_meta.update(
         {
             "quantization": model_cfg.get("quantization"),
-            "backend_commit": backend_meta.get("transformers_version"),
+            "backend_commit": backend_meta.get("backend_commit")
+            or backend_meta.get("transformers_version"),
         }
     )
     template = backend.chat_template_text()

@@ -1,0 +1,95 @@
+# MedGemma 2 on the ai-server via the llama.cpp backend (llama-server).
+#
+# Status: answer prefix P01 is verified on the E4B pair and on MedGemma 2
+# 26B (option_probability_mass ~0.999 in Phase 0.1-0.5); Gemma 4 26B
+# entries will be added once its GGUF exists. The prefix stays in this
+# YAML (not in code) so it can still be changed per matrix entry.
+# Reasoning budget is provisional pending the natural-thinking-length
+# study. Primary precisions (Phase 0.3-0.5): E4B = BF16 GGUF,
+# 26B = Q4_K_M GGUF (BF16 does not fit the 20 GB GPU).
+#
+# The runner spawns llama-server per model (binary resolved from
+# ~/tools/llama.cpp/build/bin/llama-server, or set `server_binary` /
+# LLAMA_SERVER_BINARY). To attach to an already-running server instead,
+# set `server_url` on the model entry and omit the spawn options.
+
+prefixes:
+  P00: "回答："
+  P01: "回答：**"
+  P02: "正解は **"
+  P03: "正解は"
+  P04: "Answer: "
+
+dataset:
+  mode: multi-year
+  years: "2018-2026"
+  image_mode: no-image
+
+matrix:
+  - run_id: medgemma2-e4b-bf16-llamacpp-direct-p01
+    condition_id: medgemma2-e4b-bf16-direct
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: direct
+    answer_prefix_id: P01
+    questions:
+      limit: null
+
+  - run_id: medgemma2-e4b-bf16-llamacpp-reasoned-p01
+    condition_id: medgemma2-e4b-bf16-reasoned
+    model:
+      id: google/medgemma-2-E4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-E4B-it-BF16.gguf
+      backend: llama_cpp
+      quantization: BF16
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 1024
+    questions:
+      limit: null
+
+  - run_id: medgemma2-26b-q4km-llamacpp-direct-p01
+    condition_id: medgemma2-26b-q4km-direct
+    model:
+      id: google/medgemma-2-26B-A4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-26B-A4B-it-Q4_K_M.gguf
+      backend: llama_cpp
+      quantization: Q4_K_M
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: direct
+    answer_prefix_id: P01
+    questions:
+      limit: null
+
+  - run_id: medgemma2-26b-q4km-llamacpp-reasoned-p01
+    condition_id: medgemma2-26b-q4km-reasoned
+    model:
+      id: google/medgemma-2-26B-A4B-it
+      path: /run/media/kokuren/OSCOO PSSD/bench/models/gguf/medgemma-2-26B-A4B-it-Q4_K_M.gguf
+      backend: llama_cpp
+      quantization: Q4_K_M
+      n_gpu_layers: 99
+      ctx_size: 8192
+      n_probs: 200
+      revision: null
+    condition: reasoned
+    answer_prefix_id: P01
+    reasoning:
+      budget_tokens: 1024
+    questions:
+      limit: null
