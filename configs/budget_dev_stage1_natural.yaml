@@ -1,6 +1,6 @@
-# Budget dev stage 1, natural-length probe: budget 8192 so traces can
-# close on their own; ctx 12288 (max prompt among the 20 is ~858
-# tokens, so 8192 + prompt would overflow a ctx of 8192).
+# Budget dev stage 1, natural-length probe: budget 8192 so traces
+# can close on their own; ctx 16384 (user directive 2026-12-05;
+# prompt max ~1,375 + 8,192 thinking needs more than 8192).
 prefixes:
   P00: "回答："
   P01: "回答：**"
@@ -23,7 +23,7 @@ matrix:
       backend: llama_cpp
       quantization: BF16
       n_gpu_layers: 99
-      ctx_size: 12288
+      ctx_size: 16384
       n_probs: 200
       revision: null
     condition: reasoned
@@ -41,7 +41,7 @@ matrix:
       backend: llama_cpp
       quantization: BF16
       n_gpu_layers: 99
-      ctx_size: 12288
+      ctx_size: 16384
       n_probs: 200
       revision: null
     condition: reasoned
@@ -59,7 +59,7 @@ matrix:
       backend: llama_cpp
       quantization: Q4_K_M
       n_gpu_layers: 99
-      ctx_size: 12288
+      ctx_size: 16384
       n_probs: 200
       revision: null
     condition: reasoned
@@ -77,7 +77,7 @@ matrix:
       backend: llama_cpp
       quantization: Q4_K_M
       n_gpu_layers: 99
-      ctx_size: 12288
+      ctx_size: 16384
       n_probs: 200
       revision: null
     condition: reasoned
